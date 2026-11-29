@@ -645,3 +645,8 @@ market.yandex.ru###\/content\/page\/content\/defaultPage\/stickyOfferLight\/cart
 holod.media##.kg-bookmark-container
 holod.media##.holod-article-ad
 !========================================================================================================================================================
+! I do not use this info shit cringe, but it may help:
+www.tiktok.com##.pointer-events-auto
+www.tiktok.com##.launch-popup-sheet-host
+www.tiktok.com##.matrix-smart-wrapper
+!========================================================================================================================================================
