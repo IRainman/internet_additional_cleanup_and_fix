@@ -86,6 +86,7 @@ www.netall.ru##.topic_1
 id41.ru##.commerc_tp
 ! ========================================================================================================================================================
 ||ozon.ru/api/*recommend*
+||ozone.ru/s3/*.png$image
 ! Рекомендации
 ozon.ru##[class*="recommend"]
 ozon.ru##:has-text(Вам может понравиться)
@@ -99,10 +100,9 @@ ozon.ru##:has-text(Ozon Premium)
 ! Видео
 ozon.ru##video
 !
-||ozon.ru##.banner
-||ozon.ru##.carousel-container
-||ozon.ru##.products-carousel
-||ozone.ru/s3/*.png$image
+ozon.ru##.banner
+ozon.ru##.carousel-container
+ozon.ru##.products-carousel
 www.ozon.ru##.dt3
 !
 finance.ozon.ru##.ozon
