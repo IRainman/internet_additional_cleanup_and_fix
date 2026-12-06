@@ -310,7 +310,7 @@
 #||swdist.apple.com^
 #||swdownload.apple.com^
 ||safebrowsing*.apple^
-||swscan.apple.com^
+#||swscan.apple.com^
 #||ocsp.apple.com^
 #||ocsp2.apple.com^
 #||crl.apple.com^
