@@ -40,8 +40,8 @@
 @@||clienttracing-pa.googleapis.com^
 @@||collector.github.com^
 @@||config.edge.skype.com^
-@@||consentag.eu^
 @@||consent.trustarc.com^
+@@||consentag.eu^
 @@||copilot-telemetry.githubusercontent.com^
 @@||coppersurfer.tk^
 @@||crash.ant.sberbank.ru^
@@ -162,12 +162,13 @@
 @@||telemetry.zoom.us^
 @@||tfile.co^
 @@||tor4me.info^
+@@||tracker.lelux.fi^
 @@||transcend-cdn.com^
 @@||uniondht.org^
 @@||userlocation.googleapis.com^
 @@||verify.yandex.ru^
-@@||w3-reporting.reddit.com^
 @@||w3-reporting-nel.reddit.com^
+@@||w3-reporting.reddit.com^
 @@||www.telecommandsvc.microsoft.com^
 @@||x230.0fees.us^
 @@||xp.apple.com^
