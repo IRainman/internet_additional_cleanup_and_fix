@@ -304,22 +304,22 @@
 #||avcdn.net^
 
 # Data leak to Apple:
-||safebrowsing*.apple^
-#||push.apple.com^
-#||gdmf.apple.com^
+#||crl.apple.com^
 #||gdmf-ados.apple.com^
+#||gdmf.apple.com^
 #||mesu.apple.com^
-#||updates.cdn-apple.com^
-#||updates-http.cdn-apple.com^
+#||push.apple.com^
 #||swcdn.apple.com^
 #||swdist.apple.com^
 #||swdownload.apple.com^
 #||swscan.apple.com^
-#||ocsp.apple.com^
-#||ocsp2.apple.com^
-#||crl.apple.com^
-||certs.apple.com^
+#||updates-http.cdn-apple.com^
+#||updates.cdn-apple.com^
 #||valid.apple.com^
+||certs.apple.com^
+||ocsp.apple.com^
+||ocsp2.apple.com^
+||safebrowsing*.apple^
 
 # Data leak to Samsung:
 ||samsungknox.com^
