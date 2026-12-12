@@ -163,6 +163,7 @@
 @@||tfile.co^
 @@||tor4me.info^
 @@||tracker.lelux.fi^
+@@||tracker6.lelux.fi^
 @@||transcend-cdn.com^
 @@||uniondht.org^
 @@||userlocation.googleapis.com^
@@ -191,6 +192,7 @@
 ||dns-tls.*^
 ||dns-tunnel-check.googlezip.net^
 ||dns.*^
+||dns^
 ||dnsapi.cn^
 ||dnsforfamily.com^
 ||dnsnl.alekberg.net^
@@ -234,6 +236,7 @@
 ||v.recipes^
 ||wikimedia-dns.org^
 ||wurzn.hagezi.org^
+
 #! ===== PUSH / NOTIFICATIONS =====
 #resolver.msg.global.xiaomi.net
 #||resolver.*^
@@ -301,6 +304,7 @@
 #||avcdn.net^
 
 # Data leak to Apple:
+||safebrowsing*.apple^
 #||push.apple.com^
 #||gdmf.apple.com^
 #||gdmf-ados.apple.com^
@@ -310,12 +314,11 @@
 #||swcdn.apple.com^
 #||swdist.apple.com^
 #||swdownload.apple.com^
-||safebrowsing*.apple^
 #||swscan.apple.com^
-#||ocsp.apple.com^
-#||ocsp2.apple.com^
+||ocsp.apple.com^
+||ocsp2.apple.com^
 #||crl.apple.com^
-#||certs.apple.com^
+||certs.apple.com^
 #||valid.apple.com^
 
 # Data leak to Samsung:
@@ -334,14 +337,13 @@
 ||mdp-appconf-*.heytapdl.*^
 ||remoteconfig*.hihonorcloud.com^
 
-# Chinese companies are full of cringe;
-# this is the craziest absurdity I've ever seen before for scams:
+# Chinese companies are full of cringe; this is the craziest absurdity I've ever seen before for scams:
 ||domain1.org^
 ||domain2.org^
 ||www.css^
 #
 
-# unfck and have a nice day ;)
+# Unfck and have a nice day ;)
 ||dnkeeper.*^
 ||dnkeeper-*.*^
 ||ad-host-backup-*.*^
@@ -564,15 +566,15 @@
 # Original is here https://ublockorigin.com/ and code is here https://github.com/gorhill/uBlock
 ||ublock.org^
 
-# see yadro.com - it's a company and not a scam.
+# See yadro.com - it's a company and not a scam.
 ||yadro.ru^
 
-# telegram unfck: fakes from censor.
+# Telegram unfck: fakes from censor.
 ||tlgrm.ru^
 ||telega.info^
 ||telega.me^
 
-# fake news
+# Fake news
 ||news.mail.ru^
 ##################################################################################
 # Mobile OP's unfck
