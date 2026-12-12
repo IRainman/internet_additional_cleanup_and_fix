@@ -243,7 +243,7 @@
 # Data leaks and other pseudo safety mechanism for traking, that also eat many energy resources by hashing every URL, every file, etc.
 # Data leak to Google:
 ||safebrowsing*.google*.com^
-||sb-ssl.google.com^
+||sb-ssl.google*.com^
 ||enterprise-safebrowsing.google*.com^
 ||webrisk.googleapis.com^
 ! blocked because google do this: developers.google.com/safe-browsing
