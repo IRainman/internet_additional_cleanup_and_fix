@@ -641,6 +641,12 @@ market.yandex.ru###\/content\/drawer
 market.yandex.ru###\/content\/page\/recommendationRoll
 market.yandex.ru###\/cardRecommendationRollV42
 market.yandex.ru###\/content\/page\/content\/defaultPage\/stickyOfferLight\/cartButton\/fomoPopover
+market.yandex.ru###cleanable
+market.yandex.ru###reloadable
+market.yandex.ru###\/content\/template\/header\/header\/hiddenSuggest\/heroBannerCarousel
+market.yandex.ru###\/monetizeHeroShowcase42
+market.yandex.ru###\/content\/template\/page\/seoText
+market.yandex.ru###\/content\/template\/page\/content\/search\/searchContentSync\/searchSerpStatic\/content\/content\/lazyGenerator\/initialContent\/content
 !========================================================================================================================================================
 holod.media##.kg-bookmark-container
 holod.media##.holod-article-ad
